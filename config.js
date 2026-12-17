@@ -1,4 +1,4 @@
-/* Is it a… Or…: small progressive enhancements only. */
+/* Or is it a…?: small progressive enhancements only. */
 (function () {
   "use strict";
   document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = String(new Date().getFullYear()); });
